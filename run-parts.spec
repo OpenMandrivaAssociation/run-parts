@@ -1,11 +1,11 @@
 Name:		run-parts
 Version:	5.23.2
-Release:	2
+Release:	3
 Epoch:		1
 Summary:	Run scripts or programs in a directory
 License:	GPLv2+
 Group:		System/Configuration/Other
-Url:		https://svn.mandriva.com/svn/soft/run-parts/trunk
+Url:		https://salsa.debian.org/debian/debianutils
 Source0:	http://ftp.de.debian.org/debian/pool/main/d/debianutils/debianutils_%{version}.tar.xz
 # dropped (no longer applies): Patch0:		run-parts-3.2.1-blacklist-rpm-files.patch
 Patch1:		run-parts-3.2.1-allow-dots-in-filenames.patch
